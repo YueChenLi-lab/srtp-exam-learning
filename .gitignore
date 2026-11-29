@@ -1,0 +1,12 @@
+.idea/
+target/
+
+web/node_modules/
+web/dist/
+release/
+logs/
+uploads/
+.env
+.env.local
+.env.*.local
+*.log
